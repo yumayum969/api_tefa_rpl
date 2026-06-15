@@ -1,0 +1,11 @@
+# Mengunci folder dependensi agar tidak membuat repositori GitHub menjadi bengkak
+node_modules/
+
+# Brankas rahasia lokal (Password database PostgreSQL Anda ada di sini, wajib disembunyikan!)
+.env
+
+# Berkas log sampah sistem
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
